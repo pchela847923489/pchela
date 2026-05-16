@@ -1,0 +1,49 @@
+body {
+	font-family: monospace;
+	color: white;
+	background-image: url('info/images/defaultbg.jpg');
+	background-size: cover;
+	padding: 25px;
+}
+div.class1 {
+	background-color: rgb(71, 71, 71);
+	box-shadow: 0px 0px 10px 5px rgb(255, 255, 255);
+	border-radius: 4px;
+	border-color: rgb(255, 255, 255);
+	border-style: solid;
+	padding: 25px;
+}
+div.class2 {
+	background-color: rgb(71, 71, 71, 0.3);
+	box-shadow: 0px 0px 5px 5px rgb(255, 255, 255);
+	border-radius: 4px;
+	border-color: rgb(255, 255, 255);
+	border-style: solid;
+	padding: 25px;
+}
+div.innerdesign1 {
+	background-color: rgb(71, 71, 71, 0.8);
+	border-radius: 4px;
+	border-color: rgb(255, 255, 255);
+	border-style: solid;
+	padding: 25px;	
+}
+button.class1 {
+	font-family: monospace;
+	color: white;
+	background-color: rgb(71, 71, 71, 0.8);
+	box-shadow: 0px 0px 5px 5px rgb(255, 255, 255);
+	border-radius: 4px;
+	border-color: rgb(255, 255, 255);
+	border-style: solid;
+	margin: 10px;
+	padding: 10px;
+}
+img.class1 {
+	border-radius: 4px;
+	border-color: rgb(255, 255, 255);
+	border-style: solid;
+}
+.logotext {
+	scale: 100%;
+}
